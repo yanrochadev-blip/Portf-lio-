@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yan Rocha | Portfólio</title>
+    
+    <!-- Fonte geométrica idêntica à referência do YanDev -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Chamada do arquivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- PRELOADER -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-grid" id="preloader-grid"></div>
+
+        <div class="preloader-content">
+            <div class="preloader-brand">
+                <div class="preloader-logo" id="preloader-logo">
+                    <svg viewBox="0 0 116 74" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <polygon points="2,4 21,4 48,36 38.5,47.5" fill="#000000"/>
+                        <path d="M58 4H75C95.5 4 111 18 111 37C111 56 95.5 70 75 70H20L32.5 55H74.5C86 55 94.5 47.5 94.5 37C94.5 26.5 86 19 74.5 19H65L44.5 43.5L35 32L58 4Z" fill="#000000"/>
+                    </svg>
+                </div>
+
+                <div class="preloader-name-mask" id="preloader-name-mask">
+                    <div class="preloader-word">
+                        <span class="preloader-letter">Y</span>
+                        <span class="preloader-letter">a</span>
+                        <span class="preloader-letter">n</span>
+                        <span class="preloader-letter">D</span>
+                        <span class="preloader-letter">e</span>
+                        <span class="preloader-letter">v</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#hero-editorial" class="logo scroll-link">
+                <svg class="nav-logo-icon" viewBox="0 0 116 74" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <polygon points="2,4 21,4 48,36 38.5,47.5" fill="currentColor"/>
+                    <path d="M58 4H75C95.5 4 111 18 111 37C111 56 95.5 70 75 70H20L32.5 55H74.5C86 55 94.5 47.5 94.5 37C94.5 26.5 86 19 74.5 19H65L44.5 43.5L35 32L58 4Z" fill="currentColor"/>
+                </svg>
+                <span>YanDev</span>
+            </a>
+            
+            <button class="hamburger-btn" id="hamburger" aria-label="Menu">
+                <div class="background-menu">
+                    <div class="menu__icon" id="menu-icon">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </button>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#hero-editorial" class="scroll-link">Início</a></li>
+                    <li><a href="#sobre-modern-pin" class="scroll-link">Sobre</a></li>
+                    <li><a href="#habilidades" class="scroll-link">Habilidades</a></li>
+                    <li><a href="#trajetoria" class="scroll-link">Trajetória</a></li>
+                    <li><a href="#projetos" class="scroll-link">Projetos</a></li>
+                    <li><a href="#contato" class="scroll-link">Orçamento</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-editorial" id="hero-editorial">
+        
+        <div class="hero-center-img">
+            <img src="foto/hero-yan.png" alt="Yan Rocha">
+        </div>
+
+        <div class="hero-left-col">
+            <a href="#projetos" class="hero-play-btn scroll-link">
+                <div class="play-icon">
+                    <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+                <span>Ver<br>Projetos</span>
+            </a>
+
+            <div class="hero-contact-info">
+                <div class="hello-line">Hello <span></span></div>
+                <p>Rio de Janeiro, RJ<br>Brasil</p>
+                <p class="hero-email">+55 21 99265-7230 | yanrochadev@gmail.com</p>
+            </div>
+        </div>
+
+        <div class="hero-right-col">
+            
+            <div class="hero-menu-item active">
+                <div class="menu-title-row">
+                    <h2>Yan Dev</h2>
+                    <span class="menu-num">01</span>
+                </div>
+                <div class="menu-desc-row">
+                    <div class="menu-line"></div>
+                    <p>Desenvolvedor Full-Stack</p>
+                </div>
+            </div>
+
+            <a href="#sobre-modern-pin" class="hero-menu-item link scroll-link">
+                <div class="menu-title-row">
+                    <h3>Sobre Mim</h3>
+                    <span class="menu-num">02</span>
+                </div>
+                <div class="menu-desc-row">
+                    <div class="menu-line"></div>
+                    <p>Minha Trajetória</p>
+                </div>
+            </a>
+
+            <a href="#habilidades" class="hero-menu-item link scroll-link">
+                <div class="menu-title-row">
+                    <h3>Habilidades</h3>
+                    <span class="menu-num">03</span>
+                </div>
+                <div class="menu-desc-row">
+                    <div class="menu-line"></div>
+                    <p>Tecnologias e Ferramentas</p>
+                </div>
+            </a>
+
+            <a href="#contato" class="hero-menu-item link scroll-link">
+                <div class="menu-title-row">
+                    <h3>Orçamento</h3>
+                    <span class="menu-num">04</span>
+                </div>
+                <div class="menu-desc-row">
+                    <div class="menu-line"></div>
+                    <p>Vamos trabalhar juntos?</p>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <div id="sobre">
+        
+        <section class="sobre-modern-intro" id="sobre-modern-pin">
+            
+            <div class="sobre-text-wrapper">
+                <div class="sobre-text-content">
+                    <h2 class="huge-text-sobre">
+                        YAN<br>
+                        <span class="text-highlight">ROCHA</span>
+                    </h2>
+                    <p class="sobre-modern-desc">
+                        Sou desenvolvedor, formado em Informática pelo ISERJ (FAETEC). Fui pesquisador bolsista pela FAPERJ, onde desenvolvi um projeto com HTML, CSS, JS e IA para auxiliar jovens nos vestibulares. Apresentei na Rio Innovation Week, em diversas universidades e na 5ª SNEPT em Brasília. Fui homenageado pela rede FAETEC e premiado pela FAPERJ como um dos melhores pesquisadores Jovens Talentos do Brasil.
+                    </p>
+                    
+                    <a href="#trajetoria" class="btn-modern scroll-link">
+                        <span class="btn-text">Trajetória</span>
+                        <div class="btn-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+
+            <div class="images-container">
+                <div class="img-col img-col-1">
+                    <img src="foto/foto1.jpeg" alt="Foto 1" class="sobre-photo-layer">
+                    <img src="foto/foto2.jpeg" alt="Foto 2" class="sobre-photo-layer sobre-extra-photo" style="object-position: right;">
+                    <img src="foto/foto3.jpeg" alt="Foto 3" class="sobre-photo-layer sobre-extra-photo">
+                    <img src="foto/foto4.jpeg" alt="Foto 4" class="sobre-photo-layer sobre-extra-photo">
+                    <img src="foto/foto5.jpeg" alt="Foto 5" class="sobre-photo-layer sobre-extra-photo">
+                </div>
+                <div class="img-col img-col-2"><img src="foto/foto2.jpeg" alt="Galeria 2"> </div>
+                <div class="img-col img-col-3"><img src="foto/foto3.jpeg" alt="Galeria 3"></div>
+            </div>
+
+        </section>
+
+        <section class="container" id="habilidades" style="min-height: auto; padding-top: 8rem; padding-bottom: 4rem;">
+            <div class="skills-layout">
+                
+                <div class="skills-intro reveal">
+                    <h2 class="section-title" style="line-height: 1.1; margin-bottom: 1.5rem;">
+                        Coisas que faço para que seu <br><span class="text-highlight">sistema</span> seja melhor.
+                    </h2>
+                    <p class="skills-desc">
+                        Experiência prática na criação de sistemas web, banco de dados, automações e manutenção de infraestrutura para entregar as melhores soluções.
+                    </p>
+                    
+                    <a href="#projetos" class="btn-modern scroll-link" style="margin-top: 2rem;">
+                        <span class="btn-text">Ver Projetos</span>
+                        <div class="btn-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="skills-grid">
+                    
+                    <div class="skill-card highlight reveal">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </div>
+                        <h3>Desenvolvimento</h3>
+                        <p>Criação de sistemas, automações e scripts inteligentes com Python, JavaScript e Java.</p>
+                        <span class="read-more">Linguagens &amp; Lógica</span>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+                        </div>
+                        <h3>Banco de Dados</h3>
+                        <p>Modelagem, segurança e gerenciamento de dados eficientes utilizando MySQL e Supabase.</p>
+                        <span class="read-more">Estrutura de Dados</span>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                        </div>
+                        <h3>Infraestrutura</h3>
+                        <p>Manutenção de hardware e operação avançada de sistemas operacionais Linux.</p>
+                        <span class="read-more">Hardware &amp; SO</span>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        </div>
+                        <h3>Redes</h3>
+                        <p>Conhecimento técnico avançado em infraestrutura, roteamento e switching (Cisco).</p>
+                        <span class="read-more">Conectividade</span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="container" id="trajetoria" style="min-height: auto; padding-top: 4rem;">
+            <h2 class="section-title reveal">Minha <span class="text-highlight">Trajetória</span></h2>
+            <div class="timeline">
+                <div class="timeline-progress"></div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h3>Início na Tecnologia</h3>
+                        <p><strong style="color: #fff;">Informática, Programação e Redes</strong></p>
+                        <p style="margin-top: 1rem;">Comecei minha trajetória estudando os fundamentos da informática, dando os primeiros passos em programação e me aprofundando em suporte e infraestrutura de redes.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h3>Ingresso na Pesquisa Científica</h3>
+                        <p><strong style="color: #fff;">Bolsista FAPERJ</strong></p>
+                        <p style="margin-top: 1rem;">Entrei para a FAPERJ desenvolvendo projetos com HTML, CSS, JS e Inteligência Artificial voltados para auxiliar jovens na preparação para vestibulares.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h3>Estágio e Desenvolvimento</h3>
+                        <p><strong style="color: #fff;">Suporte de TI e Automação</strong></p>
+                        <p style="margin-top: 1rem;">Conquistei um estágio na área de suporte. Além das rotinas técnicas, desenvolvi automações em Python e criei uma Intranet do zero para controle interno.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h3>Apresentações em Grandes Eventos</h3>
+                        <p><strong style="color: #fff;">Exposições Tecnológicas</strong></p>
+                        <p style="margin-top: 1rem;">Por conta dos resultados na FAPERJ, representei a instituição apresentando meus projetos em eventos de peso, como a Rio Innovation Week, diversas universidades e na 5ª SNEPT em Brasília.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h3>Reconhecimento e Premiações</h3>
+                        <p><strong style="color: #fff;">ISERJ, FAETEC e FAPERJ</strong></p>
+                        <p style="margin-top: 1rem;">Fui homenageado pela minha escola (ISERJ) e pela rede FAETEC pelo destaque acadêmico, e recebi a maior premiação da FAPERJ, eleito o Melhor Pesquisador do programa Jovens Talentos do Brasil.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <!-- ================= SEÇÃO PROJETOS EDITORIAL ================= -->
+    <section id="projetos" class="projects-editorial-section">
+        <svg class="projects-svg-filters" aria-hidden="true">
+            <defs>
+                <filter id="projects-lens-warp" x="-15%" y="-10%" width="130%" height="120%">
+                    <feImage id="lens-disp-img" result="dispMap" x="0" y="0" width="100%" height="100%" preserveAspectRatio="none" />
+                    <feDisplacementMap id="lens-disp-map" in="SourceGraphic" in2="dispMap" scale="0" xChannelSelector="R" yChannelSelector="G" />
+                </filter>
+            </defs>
+        </svg>
+
+        <div class="projects-editorial-wrapper" id="projects-pin-container">
+            
+            <div class="projects-top-bar">
+                <span class="projects-top-label">Projetos Selecionados</span>
+                <a href="#contato" class="projects-top-link scroll-link">Orçamento &rarr;</a>
+            </div>
+
+            <div class="projects-editorial-grid">
+                
+                <!-- COLUNA ESQUERDA: Título Dinâmico + Descrição Dinâmica + Botões GitHub & Ver Site -->
+                <div class="projects-left-col">
+                    <div class="projects-header-block">
+                        <span class="projects-dynamic-tag" id="dynamic-project-tag">01 / Landing Page &amp; Vitrine</span>
+                        <h2 class="projects-huge-title" id="dynamic-project-title">
+                            Perfumaria
+                        </h2>
+                        <p class="projects-subtitle" id="dynamic-project-desc">
+                            Landing page sofisticada para perfumaria, com vitrine de fragrâncias, destaque para coleções exclusivas e navegação focada em conversão.
+                        </p>
+
+                        <div class="projects-actions">
+                            <a href="https://github.com/yanrochadev-blip/TEMPLATE-PERFUMARIA-1" target="_blank" rel="noopener noreferrer" class="btn-github-code" id="dynamic-project-git">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                                </svg>
+                                <span>Ver Código</span>
+                            </a>
+
+                            <a href="https://yanrochadev-blip.github.io/TEMPLATE-PERFUMARIA-1/" target="_blank" rel="noopener noreferrer" class="btn-live-site" id="dynamic-project-site">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                                    <polyline points="7 7 17 7 17 17"></polyline>
+                                </svg>
+                                <span>Ver Site</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="projects-left-footer">
+                        <div class="projects-footer-item">
+                            <span class="footer-meta-label">Contato</span>
+                            <a href="mailto:yanrochadev@gmail.com" class="footer-meta-value">yanrochadev@gmail.com</a>
+                        </div>
+                        <div class="projects-footer-item">
+                            <span class="footer-meta-label">Portfólio</span>
+                            <span class="footer-meta-value">01 — 08</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COLUNA CENTRAL -->
+                <div class="projects-center-viewport" id="projects-viewport">
+                    <div class="projects-lens-stage" id="projects-lens-stage">
+                        <div class="projects-track" id="projects-track">
+                            
+                            <div class="project-item" 
+                                 data-index="0" 
+                                 data-tag="01 / Landing Page & Vitrine"
+                                 data-title="Perfumaria"
+                                 data-desc="Landing page sofisticada para perfumaria, com vitrine de fragrâncias, destaque para coleções exclusivas e navegação focada em conversão."
+                                 data-github="https://github.com/yanrochadev-blip/TEMPLATE-PERFUMARIA-1"
+                                 data-link="https://yanrochadev-blip.github.io/TEMPLATE-PERFUMARIA-1/">
+                                <img src="projetos/perfumaria.png" alt="Landing Page Perfumaria">
+                            </div>
+                            
+                            <div class="project-item" 
+                                 data-index="1"
+                                 data-tag="02 / Saúde & Bem-Estar"
+                                 data-title="Psicóloga Clínica"
+                                 data-desc="Página institucional acolhedora para psicóloga, apresentando especialidades, abordagem terapêutica e agendamento direto de consultas."
+                                 data-github="https://github.com/yanrochadev-blip/TEMPLAETE-PSICOLOGIA-2"
+                                 data-link="https://yanrochadev-blip.github.io/TEMPLAETE-PSICOLOGIA-2/">
+                                <img src="projetos/psicologia-2.png" alt="Landing Page Psicóloga Clínica">
+                            </div>
+                            
+                            <div class="project-item" 
+                                 data-index="2"
+                                 data-tag="03 / Serviços & Climatização"
+                                 data-title="Refrigeração"
+                                 data-desc="Landing page comercial para empresa de refrigeração e climatização, com catálogo de serviços técnicos, manutenção preventiva e orçamento rápido."
+                                 data-github="https://github.com/yanrochadev-blip/TEMPLATE-REFRIGERA-O-1"
+                                 data-link="https://yanrochadev-blip.github.io/TEMPLATE-REFRIGERA-O-1/">
+                                <img src="projetos/refrigeracao.png" alt="Landing Page Refrigeração">
+                            </div>
+                            
+                            <div class="project-item" 
+                                 data-index="3"
+                                 data-tag="04 / Mercado Imobiliário"
+                                 data-title="Imobiliária"
+                                 data-desc="Portal e landing page imobiliária moderna para exibição de empreendimentos, diferenciais dos imóveis e captação de clientes."
+                                 data-github="https://github.com/yanrochadev-blip/TEMPLAETE-IMOBILIRIARIO-1"
+                                 data-link="https://yanrochadev-blip.github.io/TEMPLAETE-IMOBILIRIARIO-1/">
+                                <img src="projetos/imobiliario.png" alt="Landing Page Imobiliária">
+                            </div>
+                            
+                            <div class="project-item" 
+                                 data-index="4"
+                                 data-tag="05 / Setor Automotivo"
+                                 data-title="Estética Automotiva"
+                                 data-desc="Landing page de alto impacto visual para estética automotiva, destacando polimento técnico, vitrificação, higienização e pacotes de cuidado."
+                                 data-github="https://github.com/yanrochadev-blip/TEMPLAETE-AUTOMOTIVA-2"
+                                 data-link="https://yanrochadev-blip.github.io/TEMPLAETE-AUTOMOTIVA-2/">
+                                <img src="projetos/estetica-automotiva.png" alt="Landing Page Estética Automotiva">
+                            </div>
+                            
+                            <div class="project-item" 
+                                 data-index="5"
+                                 data-tag="06 / Jurídico & Institucional"
+                                 data-title="Escritório de Advocacia"
+                                 data-desc="Site institucional sóbrio e profissional para advogados e escritórios jurídicos, com áreas de atuação, credenciais e canal de atendimento."
+                                 data-github="https://github.com/yanrochadev-blip/TEMPLAETE-ADVOGADO-1"
+                                 data-link="https://yanrochadev-blip.github.io/TEMPLAETE-ADVOGADO-1/">
+                                <img src="projetos/advogados.png" alt="Landing Page Escritório de Advocacia">
+                            </div>
+                            
+                            <div class="project-item" 
+                                 data-index="6"
+                                 data-tag="07 / Saúde & Terapia"
+                                 data-title="Psicologia & Atendimento"
+                                 data-desc="Landing page minimalista focada em atendimento psicológico presencial e online, estruturada para transmitir confiança e facilitar o primeiro contato."
+                                 data-github="https://github.com/yanrochadev-blip/TEMPLATE-PSICOLOGIA-1"
+                                 data-link="https://yanrochadev-blip.github.io/TEMPLATE-PSICOLOGIA-1/">
+                                <img src="projetos/psicologia-1.png" alt="Landing Page Psicologia">
+                            </div>
+                            
+                            <div class="project-item" 
+                                 data-index="7"
+                                 data-tag="08 / Tecnologia & E-commerce"
+                                 data-title="Connect Eletrônicos"
+                                 data-desc="Landing page comercial para loja de eletrônicos e acessórios, com vitrine de produtos em destaque, ofertas e direcionamento para compra."
+                                 data-github="https://github.com/yanrochadev-blip/connect-eletronicas-"
+                                 data-link="https://connect-eletronicas.vercel.app/">
+                                <img src="projetos/connect-eletronicos.png" alt="Landing Page Connect Eletrônicos">
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COLUNA DIREITA -->
+                <div class="projects-right-col">
+                    <div class="projects-index-header">
+                        <span>Índice</span>
+                        <span id="projects-active-counter">01 / 08</span>
+                    </div>
+
+                    <ul class="projects-index-list" id="projects-index-list">
+                        <li class="project-index-item active" data-target="0">
+                            <span class="index-title">Perfumaria</span>
+                            <div class="index-thumb"><img src="projetos/perfumaria.png" alt=""></div>
+                        </li>
+                        <li class="project-index-item" data-target="1">
+                            <span class="index-title">Psicóloga Clínica</span>
+                            <div class="index-thumb"><img src="projetos/psicologia-2.png" alt=""></div>
+                        </li>
+                        <li class="project-index-item" data-target="2">
+                            <span class="index-title">Refrigeração</span>
+                            <div class="index-thumb"><img src="projetos/refrigeracao.png" alt=""></div>
+                        </li>
+                        <li class="project-index-item" data-target="3">
+                            <span class="index-title">Imobiliária</span>
+                            <div class="index-thumb"><img src="projetos/imobiliario.png" alt=""></div>
+                        </li>
+                        <li class="project-index-item" data-target="4">
+                            <span class="index-title">Estética Automotiva</span>
+                            <div class="index-thumb"><img src="projetos/estetica-automotiva.png" alt=""></div>
+                        </li>
+                        <li class="project-index-item" data-target="5">
+                            <span class="index-title">Escritório de Advocacia</span>
+                            <div class="index-thumb"><img src="projetos/advogados.png" alt=""></div>
+                        </li>
+                        <li class="project-index-item" data-target="6">
+                            <span class="index-title">Psicologia &amp; Atendimento</span>
+                            <div class="index-thumb"><img src="projetos/psicologia-1.png" alt=""></div>
+                        </li>
+                        <li class="project-index-item" data-target="7">
+                            <span class="index-title">Connect Eletrônicos</span>
+                            <div class="index-thumb"><img src="projetos/connect-eletronicos.png" alt=""></div>
+                        </li>
+                    </ul>
+
+                    <div class="projects-right-footer">
+                        <span>© 2026</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div id="imageModal" class="modal">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div id="modalCaption"></div>
+    </div>
+
+    <!-- ================= NOVA SEÇÃO DE CONTATO (DESIGN EDITORIAL + ENVIO PARA O E-MAIL) ================= -->
+    <section id="contato" class="contact-modern-section">
+        <div class="contact-modern-container">
+            
+            <!-- Badge Superior -->
+            <div class="contact-pill-badge reveal">Orçamento</div>
+
+            <!-- Cabeçalho em 2 Colunas -->
+            <div class="contact-modern-header reveal">
+                <h2 class="contact-modern-title">Fale Comigo</h2>
+                <p class="contact-modern-subtitle">
+                    Conte-me sobre sua ideia ou projeto e retornarei com uma proposta personalizada em até 24 horas.
+                </p>
+            </div>
+
+            <!-- Grid Principal: Formulário à Esquerda + Card Visual à Direita -->
+            <div class="contact-modern-grid">
+                
+                <!-- Card do Formulário -->
+                <div class="contact-modern-form-card reveal">
+                    <form action="https://formsubmit.co/yanrochadev@gmail.com" method="POST">
+                        <input type="hidden" name="_subject" value="Novo orçamento solicitado pelo Portfólio!">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="box">
+
+                        <div class="contact-fields-grid">
+                            <!-- Nome -->
+                            <div class="contact-field-group">
+                                <label for="contact-name">Nome</label>
+                                <input type="text" id="contact-name" name="Nome" placeholder="Seu nome completo" required>
+                            </div>
+
+                            <!-- E-mail -->
+                            <div class="contact-field-group">
+                                <label for="contact-email">E-mail</label>
+                                <input type="email" id="contact-email" name="Email" placeholder="voce@exemplo.com" required>
+                            </div>
+
+                            <!-- WhatsApp / Telefone -->
+                            <div class="contact-field-group">
+                                <label for="contact-phone">WhatsApp / Telefone</label>
+                                <input type="tel" id="contact-phone" name="Telefone" placeholder="+55 (21) 99999-9999" required>
+                            </div>
+
+                            <!-- Tipo de Projeto -->
+                            <div class="contact-field-group">
+                                <label for="contact-service">Tipo de Projeto</label>
+                                <div class="contact-select-wrapper">
+                                    <select id="contact-service" name="Tipo_de_Projeto" required>
+                                        <option value="" disabled selected>Selecione uma opção...</option>
+                                        <option value="Landing Page / Site Institucional">Landing Page / Site Institucional</option>
+                                        <option value="Sistema Web Full-Stack / SaaS">Sistema Web Full-Stack / SaaS</option>
+                                        <option value="E-commerce / Loja Virtual">E-commerce / Loja Virtual</option>
+                                        <option value="Automação em Python / Scripts">Automação em Python / Scripts</option>
+                                        <option value="Suporte / Infraestrutura de TI">Suporte / Infraestrutura de TI</option>
+                                    </select>
+                                    <svg class="select-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <!-- Prazo Desejado -->
+                            <div class="contact-field-group">
+                                <label for="contact-date">Prazo Desejado</label>
+                                <input type="date" id="contact-date" name="Prazo_Desejado">
+                            </div>
+
+                            <!-- Orçamento Estimado -->
+                            <div class="contact-field-group">
+                                <label for="contact-budget">Orçamento Estimado</label>
+                                <input type="text" id="contact-budget" name="Orcamento_Estimado" placeholder="Ex: R$ 1.500 - R$ 3.000">
+                            </div>
+
+                            <!-- Mensagem / Detalhes -->
+                            <div class="contact-field-group full-width">
+                                <label for="contact-message">Mensagem / Detalhes do Projeto</label>
+                                <textarea id="contact-message" name="Mensagem" rows="4" placeholder="Descreva o que você precisa, funcionalidades desejadas ou dúvidas..." required></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Botão Pílula + Círculo com Seta Diagonal -->
+                        <button type="submit" class="contact-submit-pill">
+                            <span class="pill-main">Enviar Orçamento</span>
+                            <span class="pill-arrow" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                                    <polyline points="7 7 17 7 17 17"></polyline>
+                                </svg>
+                            </span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Card Visual da Direita -->
+                <div class="contact-modern-visual-card reveal">
+                    <img src="foto/hero-yan.png" alt="Yan Rocha Desenvolvedor">
+                    <div class="contact-visual-badge">Seu Projeto</div>
+                </div>
+
+            </div>
+
+            <!-- Linha Inferior de Informações (3 Colunas com Ícones Circulares) -->
+            <div class="contact-info-strip reveal">
+                
+                <div class="contact-info-box">
+                    <div class="contact-info-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                    </div>
+                    <h4>Telefone &amp; WhatsApp</h4>
+                    <p><a href="https://wa.me/5521992657230" target="_blank" rel="noopener noreferrer">+55 (21) 99265-7230</a></p>
+                    <p>Rio de Janeiro, RJ — Brasil</p>
+                </div>
+
+                <div class="contact-info-box">
+                    <div class="contact-info-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <h4>Atendimento</h4>
+                    <p>Segunda a Sexta: 08h às 19h</p>
+                    <p>Sábado: 09h às 14h</p>
+                </div>
+
+                <div class="contact-info-box">
+                    <div class="contact-info-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                        </svg>
+                    </div>
+                    <h4>Escreva para Mim</h4>
+                    <p><a href="mailto:yanrochadev@gmail.com">yanrochadev@gmail.com</a></p>
+                    <p>Resposta em até 24 horas</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Botão Flutuante WhatsApp (Preto e Branco) -->
+    <a href="https://wa.me/5521992657230?text=Ol%C3%A1%20Yan!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto."
+       class="whatsapp-float-btn"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Falar no WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.88-9.88 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+        </svg>
+    </a>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Sobre Nós</h4>
+                    <ul>
+                        <li><a href="#sobre-modern-pin" class="scroll-link">Minha Trajetória</a></li>
+                        <li><a href="#projetos" class="scroll-link">Portfólio de Projetos</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Serviços</h4>
+                    <ul>
+                        <li><a href="#">Desenvolvimento Web Full-Stack</a></li>
+                        <li><a href="#">Automações em Python</a></li>
+                        <li><a href="#">Manutenção de Hardware</a></li>
+                        <li><a href="#">Suporte e Infraestrutura</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Redes Sociais</h4>
+                    <ul>
+                        <li><a href="https://www.linkedin.com/in/yan-rocha-a3a3a22ba/" target="_blank">LinkedIn</a></li>
+                        <li><a href="https://github.com/Yanrocha0" target="_blank">GitHub</a></li>
+                        <li><a href="https://wa.me/5521992657230" target="_blank">WhatsApp</a></li>
+                        <li><a href="https://www.instagram.com/yanznn_/" target="_blank">Instagram</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contato Direto</h4>
+                    <ul>
+                        <li><a href="mailto:yanrochadev@gmail.com">yanrochadev@gmail.com</a></li>
+                        <li><a href="#">+55 (21) 99265-7230</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-left">
+                    <p>Copyright &copy; 2026 Yan Rocha. Todos os direitos reservados.</p>
+                </div>
+                <div class="footer-bottom-right">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                    <span>Brasil / Português</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bibliotecas Externas -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    
+    <!-- Chamada do arquivo JS externo -->
+    <script src="script.js"></script>
+</body>
+</html>
