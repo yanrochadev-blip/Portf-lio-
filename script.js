@@ -226,38 +226,6 @@ mm.add("(min-width: 901px)", () => {
                  }
              }, "+=0.2");
 
-    gsap.fromTo(".timeline-progress", 
-        { height: "0%" }, 
-        {
-            scrollTrigger: { trigger: ".timeline", start: "top center", end: "bottom center", scrub: 1 }, 
-            height: "100%", 
-            ease: "none"
-        }
-    );
-
-    const timelineItems = gsap.utils.toArray('.timeline-item');
-    timelineItems.forEach((item, index) => {
-        const content = item.querySelector('.timeline-content');
-        const dot = item.querySelector('.timeline-dot');
-        let xOffset = index % 2 === 0 ? -50 : 50; 
-
-        gsap.fromTo(content, 
-            { opacity: 0, x: xOffset }, 
-            { scrollTrigger: { trigger: item, start: "top center", toggleActions: "play none none reverse" }, opacity: 1, x: 0, duration: 0.8, ease: "power2.out" }
-        );
-        
-        gsap.fromTo(dot, 
-            { opacity: 0, scale: 0 }, 
-            { 
-                scrollTrigger: { trigger: item, start: "top center", toggleActions: "play none none reverse" }, 
-                opacity: 1, 
-                scale: 1, 
-                duration: 0.5, 
-                ease: "back.out(1.7)" 
-            }
-        );
-    });
-
     // ================= ANIMAÇÃO DE PROJETOS EDITORIAL + TÍTULO/DESCRIÇÃO/BOTÕES DINÂMICOS (PC) =================
     const projectsTrack = document.getElementById('projects-track');
     const projectsViewport = document.getElementById('projects-viewport');
@@ -426,37 +394,6 @@ mm.add("(max-width: 900px)", () => {
                   }
               }, "start+=0.4");
 
-    gsap.fromTo(".timeline-progress", 
-        { height: "0%" },
-        {
-            scrollTrigger: { trigger: ".timeline", start: "top 75%", end: "bottom 75%", scrub: 1 }, 
-            height: "100%", 
-            ease: "none"
-        }
-    );
-
-    const timelineItems = gsap.utils.toArray('.timeline-item');
-    timelineItems.forEach((item) => {
-        const content = item.querySelector('.timeline-content');
-        const dot = item.querySelector('.timeline-dot');
-
-        gsap.fromTo(content, 
-            { opacity: 0, x: 50 }, 
-            { scrollTrigger: { trigger: item, start: "top 75%", toggleActions: "play none none reverse" }, opacity: 1, x: 0, duration: 0.8, ease: "power2.out" }
-        );
-        
-        gsap.fromTo(dot, 
-            { opacity: 0, scale: 0 }, 
-            { 
-                scrollTrigger: { trigger: item, start: "top 75%", toggleActions: "play none none reverse" }, 
-                opacity: 1, 
-                scale: 1, 
-                duration: 0.5, 
-                ease: "back.out(1.7)" 
-            }
-        );
-    });
-
     // ================= PROJETOS MOBILE (PIN + 1 POR VEZ SUBINDO DE BAIXO PARA CIMA) =================
     const mobileProjectItems = gsap.utils.toArray('#projects-track .project-item');
     const headerBlockMob = document.querySelector('.projects-header-block');
@@ -561,12 +498,58 @@ revealElements.forEach((elem) => {
     );
 });
 
+// ================= TRAJETÓRIA =================
+mm.add("(prefers-reduced-motion: no-preference)", () => {
+    const timeline = document.querySelector("#trajetoria .timeline");
+    const steps = Array.from(timeline.querySelectorAll(".timeline-item"));
+    const counter = timeline.querySelector(".timeline-counter");
+    const prefix = counter.querySelector(".timeline-counter-prefix");
+    const strip = counter.querySelector(".timeline-counter-strip");
+    const progress = timeline.querySelector(".timeline-progress");
+    const lastStep = steps.length - 1;
+
+    const usePrefix = steps.length < 10;
+    prefix.textContent = usePrefix ? "0" : "";
+    strip.replaceChildren(...steps.map((_, index) => {
+        const number = document.createElement("span");
+        number.textContent = String(index + 1).padStart(usePrefix ? 1 : 2, "0");
+        return number;
+    }));
+    timeline.style.setProperty("--timeline-inset", `${50 / steps.length}%`);
+    counter.hidden = false;
+    timeline.classList.add("timeline-animated");
+
+    const animation = gsap.timeline({
+        scrollTrigger: {
+            trigger: steps[0],
+            start: "center 55%",
+            endTrigger: steps[lastStep],
+            end: "center 55%",
+            scrub: 0.45
+        },
+        onUpdate() {
+            const active = Math.round(this.progress() * lastStep);
+            steps.forEach((step, index) => step.classList.toggle("is-active", index === active));
+        }
+    });
+
+    steps[0].classList.add("is-active");
+    animation.fromTo(progress, { scaleY: 0 }, { scaleY: 1, ease: "none" }, 0)
+        .fromTo(strip, { yPercent: 0 }, { yPercent: -100 * lastStep / steps.length, ease: "none" }, 0);
+
+    return () => {
+        counter.hidden = true;
+        timeline.classList.remove("timeline-animated");
+        steps.forEach(step => step.classList.remove("is-active"));
+    };
+});
+
 // ================= TRANSIÇÃO GRADUAL DE FUNDO: TRAJETÓRIA (PRETO) -> PROJETOS (BRANCO) =================
 const tlThemeTransition = gsap.timeline({
     scrollTrigger: {
         trigger: "#trajetoria",
-        start: "55% center",
-        end: "bottom 15%",
+        start: "bottom 30%",
+        end: "bottom 5%",
         scrub: 1
     }
 });
@@ -578,25 +561,12 @@ tlThemeTransition
         ease: "none"
     }, 0)
     // Inverte os textos da Trajetória de branco para preto
-    .to("#trajetoria .section-title, #trajetoria .text-highlight, #trajetoria .timeline-content h3, #trajetoria .timeline-content strong", {
+    .to("#trajetoria .section-title, #trajetoria .text-highlight, #trajetoria .timeline", {
         color: "#0a0a0a",
         ease: "none"
     }, 0)
     .to("#trajetoria .timeline-content p", {
         color: "#444444",
-        ease: "none"
-    }, 0)
-    // Inverte a linha de progresso de BRANCA para PRETA conforme o fundo clareia
-    .to("#trajetoria .timeline-progress", {
-        backgroundColor: "#0a0a0a",
-        boxShadow: "0 0 0 rgba(0, 0, 0, 0)",
-        ease: "none"
-    }, 0)
-    // Inverte os pontos (bolinhas) da linha do tempo de BRANCO para PRETO
-    .to("#trajetoria .timeline-dot", {
-        backgroundColor: "#0a0a0a",
-        borderColor: "#0a0a0a",
-        boxShadow: "0 0 0 rgba(0, 0, 0, 0)",
         ease: "none"
     }, 0)
     // Revela suavemente o conteúdo da seção Projetos junto com a chegada do branco
