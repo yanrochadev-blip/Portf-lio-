@@ -1229,6 +1229,11 @@ section {
     flex-shrink: 0;
 }
 
+.project-item picture {
+    display: block;
+    height: 100%;
+}
+
 .project-item img {
     width: 100%;
     height: 100%;
@@ -2003,7 +2008,14 @@ section {
     }
 
     .project-item img {
+        display: block;
+        object-fit: contain;
         filter: grayscale(0%) contrast(102%);
+    }
+
+    .project-item:hover img,
+    .project-item.is-active img {
+        transform: none;
     }
 
     /* Contato Responsivo (Mobile) */
